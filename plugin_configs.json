@@ -958,5 +958,6 @@
   "nonebot-plugin-mortis-analysis:nonebot_plugin_mortis_analysis": "",
   "nonebot-plugin-zhihu-parser:nonebot_plugin_zhihu_parser": "",
   "nonebot-plugin-ccb:nonebot_plugin_ccb": "",
-  "nonebot-plugin-yrr-fortune:nonebot_plugin_yrr_fortune": ""
+  "nonebot-plugin-yrr-fortune:nonebot_plugin_yrr_fortune": "",
+  "nonebot-plugin-cave-rebuilt:nonebot_plugin_cave": ""
 }
