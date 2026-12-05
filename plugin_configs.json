@@ -961,5 +961,6 @@
   "nonebot-plugin-yrr-fortune:nonebot_plugin_yrr_fortune": "",
   "nonebot-plugin-cave-rebuilt:nonebot_plugin_cave": "",
   "nonebot-plugin-pixiv-dl:nonebot_plugin_pixiv_dl": "PIXIV_COOKIE=xxx\nPIXIV_R18=false\nPIXIV_SEARCH_LIMIT=10\nPIXIV_DOWNLOAD_MAX_PAGES=6\nPIXIV_TIMEOUT=30\n# PIXIV_PROXY=\"http://127.0.0.1:7890\"",
-  "nonebot-plugin-weather-fighter:nonebot_plugin_weather_fighter": ""
+  "nonebot-plugin-weather-fighter:nonebot_plugin_weather_fighter": "",
+  "nonebot-plugin-acemusic:nonebot_plugin_acemusic": ""
 }
