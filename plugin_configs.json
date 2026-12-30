@@ -964,5 +964,6 @@
   "nonebot-plugin-acemusic:nonebot_plugin_acemusic": "",
   "nonebot-plugin-spg:nonebot_plugin_spg": "",
   "nonebot-plugin-lavi:nonebot_plugin_lavi": "",
-  "nonebot-plugin-nonebot:nonebot_plugin_nonebot": ""
+  "nonebot-plugin-nonebot:nonebot_plugin_nonebot": "",
+  "nonebot-plugin-gemini-toolkit:nonebot_plugin_gemini_toolkit": ""
 }
